@@ -19,6 +19,7 @@ A lightweight, user-friendly task manager that helps you organize daily tasks wh
 ## Technologies Used
 
 ### Frontend: 
+
 - HTML5: Semantic structure for tasks, forms, and UI elements
 - CSS3 : Responsive layouts, dark theme, animations, and visual styling
 - JavaScript : Dynamic task management, progress calculation,localStorage, persistence 
