@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To‑Do App — Progress Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container" id="app" aria-labelledby="appTitle">
+    <header class="header">
+      <h1 id="appTitle">Tasks</h1>
+      <p class="subtitle">Your personal productivity and time management tool</p>
+    </header>
+
+    <section class="new-task" aria-labelledby="newTaskLabel">
+      <label id="newTaskLabel" class="visually-hidden">Add a new task</label>
+      <form id="taskForm" autocomplete="off">
+        <input id="taskInput" name="task" type="text" placeholder="Add a task — press Enter to save" aria-label="Task description" required />
+        <button id="addBtn" type="submit" aria-label="Add task">Add</button>
+      </form>
+    </section>
+
+    <section class="controls" aria-label="Task controls">
+      <div class="filters" role="tablist" aria-label="Filter tasks">
+        <button class="filter active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter" data-filter="active" role="tab" aria-selected="false">Active</button>
+        <button class="filter" data-filter="completed" role="tab" aria-selected="false">Completed</button>
+      </div>
+      <div class="actions">
+        <button id="clearCompleted" class="muted">Clear completed</button>
+        <button id="clearAll" class="muted">Clear all</button>
+      </div>
+    </section>
+
+    <section class="list-wrap" aria-live="polite">
+      <ul id="taskList" class="task-list" aria-label="Task list"></ul>
+      <div id="empty" class="empty">No tasks — add your first task above.</div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-top">
+        <small id="count" class="count">0 tasks</small>
+        <div class="help">
+          <small>Shortcuts: <strong>Enter</strong> add • <strong>Esc</strong> clear input • <strong>E</strong> edit selected</small>
+        </div>
+      </div>
+      <div class="progress-container" aria-label="Task completion progress">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
